@@ -2,6 +2,12 @@ set dotenv-load
 set export
 set shell := ["bash", "-c"]
 
+# Install dependencies
+install:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    npm install
+
 # Register the stdio MCP server with Claude Code
 register-claude-stdio:
     #!/usr/bin/env bash
